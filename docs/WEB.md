@@ -1027,3 +1027,16 @@ workflow by hand from the **Actions** tab. The site address is
 The app is a plain static site, so any static host works too (Netlify,
 Cloudflare Pages, a university web server). Run `python scripts/build_web.py`
 and upload the `web/` folder.
+
+**Netlify.** `netlify.toml` holds the build settings, so nothing needs to be
+typed in:
+
+1. In Netlify, choose **Add new site → Import an existing project**, pick
+   GitHub and this repository, and keep the settings it shows (build command
+   `python scripts/build_web.py`, publish directory `web`).
+2. Under **Site configuration → Change site name**, pick the address, for
+   example `mylab-lang` for `https://mylab-lang.netlify.app`.
+
+Every push to `main` then redeploys, and pull requests get preview links.
+Netlify and GitHub Pages can serve the app at the same time: each copy keeps
+its own files, because browsers store them per address.

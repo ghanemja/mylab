@@ -399,8 +399,8 @@ us.
   exists.
 - The project's own framing removes any doubt about intent. README line 4
   says it is for people "who can't afford a MATLAB license".
-  [docs/launch/LINKEDIN.md](launch/LINKEDIN.md) line 9 says "So I built a
-  free alternative".
+  A LinkedIn launch draft once kept in the repository (`docs/launch/LINKEDIN.md`,
+  since removed) said "So I built a free alternative".
 - Being free arguably makes the "compete with the … businesses of
   MathWorks" limb fit better, not worse, because the stated aim is to serve
   people who would otherwise need a licence.
@@ -450,7 +450,7 @@ CLEANROOM line have since been replaced:
 | [datasets/matlab-tasks/README.md](../datasets/matlab-tasks/README.md) lines 117–127 | Invites people to "publish results" and "compare engines", and asks them to report tasks that behave differently on MATLAB | Invites it | Engaged only if someone runs MATLAB to do it. |
 | [.github/ISSUE_TEMPLATE/report-a-difference.yml](../.github/ISSUE_TEMPLATE/report-a-difference.yml) lines 35–40 | Asks reporters to paste "What MATLAB printed", with release | Yes, by the reporter | Binds the reporter's own licence (see section 5). |
 | [CLEANROOM.md](../CLEANROOM.md) line 20 | Says contributors may learn behaviour by "observing the behaviour of MATLAB or GNU Octave as a black box" | Invites it | **Conflicts with SLA 3.4 and OSA §3.2(3) for MATLAB.** It is fine for Octave. |
-| [docs/launch/LINKEDIN.md](launch/LINKEDIN.md) line 9 | "a free alternative" | No | Not restricted. Relevant to Q3 because it shows positioning. |
+| A LinkedIn launch draft, `docs/launch/LINKEDIN.md` line 9 (since removed from the repository) | "a free alternative" | No | Not restricted. Relevant to Q3 because it shows positioning. |
 | Web app "Publish report" (`web/js/report.js`) | Publishes a user's own code and output | No | None. It contains no comparison with MATLAB. |
 
 **My reading.** The published comparisons are fine as they stand. They

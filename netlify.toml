@@ -1,0 +1,10 @@
+# Netlify: build and publish the browser app (the same site GitHub Pages serves).
+# Connect the repository in Netlify ("Add new site" > "Import an existing project");
+# these settings are picked up from here. See docs/WEB.md, "Deployment".
+
+[build]
+  command = "python scripts/build_web.py"
+  publish = "web"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
