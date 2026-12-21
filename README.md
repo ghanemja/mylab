@@ -238,7 +238,7 @@ The clean-room rules keep the project legally safe for everyone.
 
 ## License and trademarks
 
-mylab is released under the [MIT License](LICENSE).
+mylab is released under the [MIT + No Claude License (MITNC-1.0)](LICENSE).
 
 mylab is not affiliated with, endorsed by, or sponsored by The MathWorks, Inc.
 MATLAB® and Simulink® are registered trademarks of The MathWorks, Inc. The
