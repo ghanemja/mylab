@@ -4,7 +4,7 @@
   "description": "Run, check and debug .m files with mylab, the free open-source interpreter for MATLAB-language code. Syntax colouring, problems as you type, help on hover, completion and sections.",
   "version": "1.0.0",
   "publisher": "mylab",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "icon": "images/icon.png",
   "homepage": "https://github.com/ghanemja/mylab/blob/main/docs/VSCODE.md",
   "repository": {

@@ -71,4 +71,4 @@ commands, problems, hover help and completion work there too.
 - [What mylab supports](https://github.com/ghanemja/mylab/blob/main/docs/COMPATIBILITY.md)
 - [Report a problem](https://github.com/ghanemja/mylab/issues)
 
-MIT licence. MATLAB is a registered trademark of The MathWorks, Inc.
+MITNC-1.0 licence (MIT + No Claude), see [LICENSE](LICENSE). MATLAB is a registered trademark of The MathWorks, Inc.
